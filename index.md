@@ -1,89 +1,137 @@
 Privacy Policy for Voidleap
 
-Effective Date: 16 May 2026
+Effective Date: 14 July 2026
 Developer: Innovative Freak
 Contact: innofreakz@gmail.com
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 OVERVIEW
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Voidleap is a completely offline mobile game. We are committed 
-to protecting your privacy. This policy explains clearly 
-what data we collect — and the answer is simple: none.
+Voidleap is a mobile arcade game. This policy explains
+what data is collected, why, and how it is used.
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 DATA WE COLLECT
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-We do not collect, store, transmit, or share any personal 
-data whatsoever. This includes but is not limited to:
+We do not directly collect any personal data.
+However, our third party advertising partner
+Google AdMob may collect the following:
 
-✦ No name, email, or contact information
-✦ No location data
-✦ No device identifiers
-✦ No usage analytics or gameplay statistics
-✦ No crash reports sent to external servers
-✦ No cookies or tracking technologies
-✦ No advertising identifiers
+✦ Advertising ID (Android Ad ID)
+✦ IP address
+✦ Device information (model, OS version)
+✦ General location (country/region level only)
+✦ App usage and interaction data
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 DATA STORED ON YOUR DEVICE
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-The only data stored is your best score, saved locally 
-on your device using your device's built-in storage. 
+The only data stored locally on your device
+by Voidleap itself is:
+
+✦ Your best score — saved locally using
+  device storage (Hive)
+✦ Audio preferences (music on/off, sfx on/off)
+
 This data:
-
 ✦ Never leaves your device
-✦ Is never transmitted to us or any third party
-✦ Can be deleted at any time by uninstalling the app
+✦ Is never sent to us or any third party
+✦ Is deleted when you uninstall the app
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ADVERTISING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Voidleap uses Google AdMob to display banner
+advertisements. AdMob may serve personalized
+or non-personalized ads based on your device
+settings and location.
+
+AdMob collects and uses data in accordance
+with Google's privacy policy:
+https://policies.google.com/privacy
+
+To opt out of personalized ads:
+✦ Android: Settings → Google → Ads →
+  Delete advertising ID or
+  Opt out of Ads Personalization
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 INTERNET ACCESS
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Voidleap does not require an internet connection and does 
-not make any network requests. The game works fully 
-offline at all times.
+Voidleap requires internet access solely
+for the purpose of loading advertisements.
+All gameplay is fully offline. No gameplay
+data is transmitted over the internet.
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 THIRD PARTY SERVICES
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Voidleap does not integrate any third party services, 
-including but not limited to:
+Voidleap integrates the following third
+party service:
 
-✦ No advertising networks (AdMob, Meta Ads, etc.)
-✦ No analytics platforms (Firebase, Mixpanel, etc.)
-✦ No social login (Google, Facebook, Apple, etc.)
-✦ No in-app purchase services
-✦ No crash reporting tools (Crashlytics, Sentry, etc.)
+✦ Google AdMob (advertising)
+  Privacy policy: https://policies.google.com/privacy
 
-━━━━━━━━━━━━━━━━━━━━━━━
+We do not integrate:
+✦ No analytics platforms
+✦ No social login
+✦ No crash reporting tools
+✦ No in-app purchases
+✦ No user accounts
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHILDREN'S PRIVACY
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Voidleap is safe for all ages. Since we collect no data 
-of any kind, the game fully complies with the 
-Children's Online Privacy Protection Act (COPPA) and 
-similar regulations worldwide. We do not knowingly 
-collect data from anyone, including children under 13.
+Voidleap is rated for ages 13 and above.
+We do not knowingly collect personal data
+from children under 13. AdMob is configured
+to serve non-personalized ads only, in
+compliance with COPPA regulations.
 
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DATA SECURITY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All data transmitted by AdMob is encrypted
+in transit using industry standard TLS/HTTPS.
+We do not store, process, or have access to
+any data collected by AdMob.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YOUR RIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Depending on your location you may have
+the right to:
+
+✦ Opt out of personalized advertising
+  (via device settings as described above)
+✦ Delete locally stored data
+  (by uninstalling the app)
+✦ Request information about data collected
+  by AdMob directly from Google at:
+  https://myaccount.google.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHANGES TO THIS POLICY
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-If we ever update this game to include features that 
-affect privacy, this policy will be updated accordingly 
-and the effective date will change. We encourage you 
-to review this page periodically.
+If we update this policy the effective date
+will change. We encourage you to review
+this page periodically. Continued use of
+the app after changes means you accept
+the updated policy.
 
-━━━━━━━━━━━━━━━━━━━━━━━
-CONTACT US
-━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-If you have any questions about this privacy policy, 
-please contact us at:
-
+For privacy questions contact:
 📧 innofreakz@gmail.com
